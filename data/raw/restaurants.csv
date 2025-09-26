@@ -1,0 +1,81 @@
+restaurant_id,restaurant_name,city,cuisine_type,avg_rating,total_orders,avg_delivery_time,is_chain,delivery_radius_km,min_order_value,commission_rate
+REST_000_Mumbai,McDonald's - Mumbai,Mumbai,Italian,3.6,955,32.7,True,3.5,227.07,0.172
+REST_000_Delhi,McDonald's - Delhi,Delhi,Continental,4.5,952,29.7,True,7.7,283.52,0.234
+REST_000_Bangalore,McDonald's - Bangalore,Bangalore,Indian,4.6,991,39.1,True,4.3,117.94,0.16
+REST_000_Chennai,McDonald's - Chennai,Chennai,Italian,4.2,1000,26.8,True,5.4,161.88,0.163
+REST_000_Kolkata,McDonald's - Kolkata,Kolkata,Japanese,4.3,964,40.7,True,5.5,243.8,0.236
+REST_000_Hyderabad,McDonald's - Hyderabad,Hyderabad,Italian,3.7,1020,18.9,True,7.3,181.44,0.187
+REST_000_Pune,McDonald's - Pune,Pune,Mexican,4.9,967,33.5,True,7.4,207.13,0.15
+REST_000_Ahmedabad,McDonald's - Ahmedabad,Ahmedabad,Japanese,4.6,1058,29.4,True,6.6,272.27,0.18
+REST_001_Mumbai,KFC - Mumbai,Mumbai,Italian,4.2,1034,20.3,True,6.7,229.37,0.228
+REST_001_Delhi,KFC - Delhi,Delhi,Fast Food,3.9,1026,30.3,True,5.7,136.49,0.168
+REST_001_Bangalore,KFC - Bangalore,Bangalore,Indian,3.8,1019,29.2,True,5.2,245.32,0.201
+REST_001_Chennai,KFC - Chennai,Chennai,Chinese,3.3,977,28.8,True,4.8,210.42,0.245
+REST_001_Kolkata,KFC - Kolkata,Kolkata,Mexican,3.9,1022,30.6,True,4.5,109.33,0.2
+REST_001_Hyderabad,KFC - Hyderabad,Hyderabad,Indian,4.1,974,31.6,True,5.9,142.59,0.217
+REST_001_Pune,KFC - Pune,Pune,Thai,4.1,975,26.3,True,5.4,217.5,0.197
+REST_001_Ahmedabad,KFC - Ahmedabad,Ahmedabad,Continental,3.9,981,24.0,True,4.9,270.18,0.175
+REST_002_Mumbai,Pizza Hut - Mumbai,Mumbai,Japanese,3.9,1055,36.7,True,7.6,178.51,0.233
+REST_002_Delhi,Pizza Hut - Delhi,Delhi,Mexican,3.4,1016,29.8,True,4.9,215.27,0.178
+REST_002_Bangalore,Pizza Hut - Bangalore,Bangalore,Continental,3.1,1016,35.7,True,3.4,267.23,0.22
+REST_002_Chennai,Pizza Hut - Chennai,Chennai,Mexican,3.7,1040,24.8,True,3.9,225.32,0.246
+REST_002_Kolkata,Pizza Hut - Kolkata,Kolkata,Italian,3.8,1010,31.3,True,5.1,286.61,0.24
+REST_002_Hyderabad,Pizza Hut - Hyderabad,Hyderabad,Thai,3.6,950,20.6,True,6.9,112.19,0.237
+REST_002_Pune,Pizza Hut - Pune,Pune,Japanese,4.0,1038,22.3,True,5.7,143.74,0.174
+REST_002_Ahmedabad,Pizza Hut - Ahmedabad,Ahmedabad,Italian,3.7,1041,18.3,True,6.3,144.9,0.186
+REST_003_Mumbai,Domino's - Mumbai,Mumbai,Indian,3.1,978,26.0,True,6.2,100.49,0.185
+REST_003_Delhi,Domino's - Delhi,Delhi,Fast Food,4.2,1025,45.5,True,4.0,126.1,0.203
+REST_003_Bangalore,Domino's - Bangalore,Bangalore,Japanese,3.2,976,28.8,True,3.4,112.8,0.159
+REST_003_Chennai,Domino's - Chennai,Chennai,Mexican,4.4,963,37.4,True,6.8,139.88,0.178
+REST_003_Kolkata,Domino's - Kolkata,Kolkata,Italian,4.1,1001,21.8,True,3.9,281.08,0.221
+REST_003_Hyderabad,Domino's - Hyderabad,Hyderabad,Fast Food,3.3,1014,24.6,True,7.4,289.08,0.161
+REST_003_Pune,Domino's - Pune,Pune,Chinese,3.2,1054,29.3,True,7.6,279.73,0.249
+REST_003_Ahmedabad,Domino's - Ahmedabad,Ahmedabad,Thai,4.1,1021,23.0,True,5.7,140.71,0.211
+REST_004_Mumbai,Subway - Mumbai,Mumbai,Indian,4.5,989,33.6,True,5.0,193.5,0.21
+REST_004_Delhi,Subway - Delhi,Delhi,Chinese,4.4,1022,21.2,True,4.0,284.44,0.246
+REST_004_Bangalore,Subway - Bangalore,Bangalore,Indian,5.3,970,22.2,True,5.0,101.55,0.161
+REST_004_Chennai,Subway - Chennai,Chennai,Thai,4.3,983,35.9,True,6.0,111.86,0.182
+REST_004_Kolkata,Subway - Kolkata,Kolkata,Continental,4.0,1036,23.2,True,5.7,255.45,0.246
+REST_004_Hyderabad,Subway - Hyderabad,Hyderabad,Mexican,3.8,1013,26.6,True,4.0,134.33,0.201
+REST_004_Pune,Subway - Pune,Pune,Fast Food,2.8,980,37.3,True,6.0,168.98,0.189
+REST_004_Ahmedabad,Subway - Ahmedabad,Ahmedabad,Indian,3.8,983,28.3,True,6.5,276.63,0.179
+REST_005_Mumbai,Burger King - Mumbai,Mumbai,Continental,5.2,1002,24.5,True,6.7,204.77,0.22
+REST_005_Delhi,Burger King - Delhi,Delhi,Thai,4.3,1043,22.1,True,4.7,105.6,0.187
+REST_005_Bangalore,Burger King - Bangalore,Bangalore,Italian,3.6,1010,40.2,True,5.0,188.33,0.244
+REST_005_Chennai,Burger King - Chennai,Chennai,Fast Food,4.5,1015,25.5,True,6.1,104.68,0.235
+REST_005_Kolkata,Burger King - Kolkata,Kolkata,Continental,3.6,994,30.7,True,3.8,158.68,0.199
+REST_005_Hyderabad,Burger King - Hyderabad,Hyderabad,Indian,3.7,1026,45.0,True,7.2,253.5,0.187
+REST_005_Pune,Burger King - Pune,Pune,Thai,3.4,988,22.1,True,4.3,163.97,0.179
+REST_005_Ahmedabad,Burger King - Ahmedabad,Ahmedabad,Chinese,3.2,1049,19.7,True,4.4,153.27,0.199
+REST_006_Mumbai,Local Restaurant 1 - Mumbai,Mumbai,Continental,3.6,1004,41.6,False,3.7,241.93,0.228
+REST_006_Delhi,Local Restaurant 1 - Delhi,Delhi,Fast Food,3.8,955,23.9,False,3.7,116.74,0.164
+REST_006_Bangalore,Local Restaurant 1 - Bangalore,Bangalore,Mexican,4.4,1005,40.5,False,4.8,265.82,0.175
+REST_006_Chennai,Local Restaurant 1 - Chennai,Chennai,Chinese,2.8,999,34.4,False,5.0,248.61,0.233
+REST_006_Kolkata,Local Restaurant 1 - Kolkata,Kolkata,Mexican,4.3,987,32.2,False,6.5,170.45,0.219
+REST_006_Hyderabad,Local Restaurant 1 - Hyderabad,Hyderabad,Japanese,4.4,988,28.2,False,4.7,220.85,0.162
+REST_006_Pune,Local Restaurant 1 - Pune,Pune,Mexican,3.5,1024,29.6,False,4.4,218.53,0.217
+REST_006_Ahmedabad,Local Restaurant 1 - Ahmedabad,Ahmedabad,Thai,4.0,988,19.4,False,6.4,192.15,0.193
+REST_007_Mumbai,Local Restaurant 2 - Mumbai,Mumbai,Continental,3.8,994,29.9,False,6.5,203.71,0.211
+REST_007_Delhi,Local Restaurant 2 - Delhi,Delhi,Fast Food,4.4,1021,15.3,False,4.9,144.56,0.192
+REST_007_Bangalore,Local Restaurant 2 - Bangalore,Bangalore,Japanese,3.2,1014,13.2,False,3.9,295.77,0.204
+REST_007_Chennai,Local Restaurant 2 - Chennai,Chennai,Italian,4.1,1017,28.8,False,7.5,187.41,0.152
+REST_007_Kolkata,Local Restaurant 2 - Kolkata,Kolkata,Continental,4.1,1015,30.5,False,3.5,246.32,0.152
+REST_007_Hyderabad,Local Restaurant 2 - Hyderabad,Hyderabad,Fast Food,3.1,993,35.2,False,7.7,139.85,0.186
+REST_007_Pune,Local Restaurant 2 - Pune,Pune,Chinese,3.9,1025,23.7,False,5.2,223.69,0.246
+REST_007_Ahmedabad,Local Restaurant 2 - Ahmedabad,Ahmedabad,Mexican,4.4,1010,23.2,False,5.4,185.57,0.226
+REST_008_Mumbai,Fine Dining 1 - Mumbai,Mumbai,Fast Food,4.5,995,30.5,False,6.2,208.02,0.234
+REST_008_Delhi,Fine Dining 1 - Delhi,Delhi,Indian,4.2,1015,34.9,False,4.1,191.8,0.158
+REST_008_Bangalore,Fine Dining 1 - Bangalore,Bangalore,Thai,4.6,992,32.6,False,6.3,207.12,0.242
+REST_008_Chennai,Fine Dining 1 - Chennai,Chennai,Japanese,5.2,902,30.0,False,3.2,273.38,0.188
+REST_008_Kolkata,Fine Dining 1 - Kolkata,Kolkata,Italian,4.3,985,33.3,False,5.0,275.68,0.16
+REST_008_Hyderabad,Fine Dining 1 - Hyderabad,Hyderabad,Chinese,4.4,1024,39.3,False,3.6,279.27,0.226
+REST_008_Pune,Fine Dining 1 - Pune,Pune,Japanese,3.2,1003,31.5,False,6.7,104.04,0.238
+REST_008_Ahmedabad,Fine Dining 1 - Ahmedabad,Ahmedabad,Chinese,3.3,1017,10.0,False,7.5,268.78,0.237
+REST_009_Mumbai,Fine Dining 2 - Mumbai,Mumbai,Thai,4.1,1013,23.0,False,3.7,229.68,0.153
+REST_009_Delhi,Fine Dining 2 - Delhi,Delhi,Italian,3.8,1009,26.7,False,4.5,271.81,0.219
+REST_009_Bangalore,Fine Dining 2 - Bangalore,Bangalore,Indian,3.8,994,26.3,False,3.7,277.57,0.189
+REST_009_Chennai,Fine Dining 2 - Chennai,Chennai,Mexican,4.0,1022,38.9,False,4.6,191.62,0.189
+REST_009_Kolkata,Fine Dining 2 - Kolkata,Kolkata,Thai,4.6,1022,35.9,False,7.6,131.52,0.228
+REST_009_Hyderabad,Fine Dining 2 - Hyderabad,Hyderabad,Italian,3.6,974,21.2,False,4.2,141.66,0.184
+REST_009_Pune,Fine Dining 2 - Pune,Pune,Chinese,4.0,988,46.1,False,7.5,110.91,0.211
+REST_009_Ahmedabad,Fine Dining 2 - Ahmedabad,Ahmedabad,Indian,3.7,1016,28.9,False,3.7,169.8,0.152
