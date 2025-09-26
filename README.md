@@ -58,8 +58,9 @@ A comprehensive data analytics dashboard for Zomato food delivery platform analy
 
 ## Deployment
 
-This project is deployed on Streamlit Cloud and accessible at: [Your Streamlit Cloud URL]
+This project is deployed on Streamlit Cloud and accessible at: [https://zomato-analytics-dashboard-5h9s9bvmo5fquzxvaj2ejj.streamlit.app/]
 
 ## Author
+
 
 Zomato Product Analyst Project
